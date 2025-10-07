@@ -2,9 +2,9 @@
 sidebar: sidebar 
 permalink: whats-new.html 
 keywords: 'what"s new, features, new, release notes, limitations, known issues, enhancements, fixes' 
-summary: 了解NetApp控制台中 Azure Blob 存储的新功能。 
+summary: 了解NetApp Console中 Azure Blob 存储的新功能。 
 ---
-= NetApp控制台中 Azure Blob 存储的新增功能
+= NetApp Console中 Azure Blob 存储的新增功能
 :hardbreaks:
 :allow-uri-read: 
 :nofooter: 
@@ -14,7 +14,7 @@ summary: 了解NetApp控制台中 Azure Blob 存储的新功能。
 
 
 [role="lead"]
-了解NetApp控制台中 Azure Blob 存储的新功能。
+了解NetApp Console中 Azure Blob 存储的新功能。
 
 
 
@@ -22,13 +22,13 @@ summary: 了解NetApp控制台中 Azure Blob 存储的新功能。
 
 
 
-=== BlueXP现在是NetApp控制台
+=== BlueXP现在是NetApp Console
 
 BlueXP已重新命名并重新设计，以更好地反映其在管理数据基础设施中的作用。
 
-NetApp控制台提供企业级跨本地和云环境的存储和数据服务的集中管理，提供实时洞察、更快的工作流程和简化的管理。
+NetApp Console提供企业级跨本地和云环境的存储和数据服务的集中管理，提供实时洞察、更快的工作流程和简化的管理。
 
-有关更改的详细信息，请参阅 https://docs.netapp.com/us-en/console-relnotes/index.html["NetApp控制台发行说明"]。
+有关更改的详细信息，请参阅 https://docs.netapp.com/us-en/console-relnotes/index.html["NetApp Console发行说明"]。
 
 
 

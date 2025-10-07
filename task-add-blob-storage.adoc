@@ -2,9 +2,9 @@
 sidebar: sidebar 
 permalink: task-add-blob-storage.html 
 keywords: blob storage, blob working environment, azure blob storage accounts, azure blob working environment, add storage accounts, netapp console, system 
-summary: 一旦您的 Azure Blob 存储系统在NetApp控制台系统页面中可用，您就可以直接从控制台添加其他存储帐户。 
+summary: 一旦您的 Azure Blob 存储系统在NetApp Console系统页面中可用，您就可以直接从控制台添加其他存储帐户。 
 ---
-= 在NetApp控制台中添加 Azure Blob 存储帐户
+= 在NetApp Console中添加 Azure Blob 存储帐户
 :hardbreaks:
 :allow-uri-read: 
 :nofooter: 
@@ -14,7 +14,7 @@ summary: 一旦您的 Azure Blob 存储系统在NetApp控制台系统页面中�
 
 
 [role="lead"]
-一旦您的 Azure Blob 存储系统在NetApp控制台系统页面中可用，您就可以直接从控制台添加其他存储帐户。
+一旦您的 Azure Blob 存储系统在NetApp Console系统页面中可用，您就可以直接从控制台添加其他存储帐户。
 
 .步骤
 . 在“系统”页面中，选择 Azure Blob 存储系统以查看其概览页面。

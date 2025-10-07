@@ -2,9 +2,9 @@
 sidebar: sidebar 
 permalink: task-change-blob-storage-settings.html 
 keywords: blob storage, blob working environment, azure blob storage accounts, azure blob working environment, system 
-summary: 一旦您的 Azure Blob 存储系统在“系统”页面中可用，您就可以直接从NetApp控制台更改某些存储帐户属性。 
+summary: 一旦您的 Azure Blob 存储系统在“系统”页面中可用，您就可以直接从NetApp Console更改某些存储帐户属性。 
 ---
-= 在NetApp控制台中更改 Azure Blob 存储帐户设置
+= 在NetApp Console中更改 Azure Blob 存储帐户设置
 :hardbreaks:
 :allow-uri-read: 
 :nofooter: 
@@ -14,7 +14,7 @@ summary: 一旦您的 Azure Blob 存储系统在“系统”页面中可用，�
 
 
 [role="lead"]
-一旦您的 Azure Blob 存储系统在“系统”页面中可用，您就可以直接从NetApp控制台更改某些存储帐户属性。
+一旦您的 Azure Blob 存储系统在“系统”页面中可用，您就可以直接从NetApp Console更改某些存储帐户属性。
 
 请注意，您无法更改存储帐户名称、Azure 区域或存储的性能类型。
 
