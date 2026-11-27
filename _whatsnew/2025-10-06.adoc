@@ -4,6 +4,7 @@
 
 
 
+[[bluexp-is-now-netapp-console]]
 === BlueXP现在是NetApp Console
 
 BlueXP已重新命名并重新设计，以更好地反映其在管理数据基础设施中的作用。

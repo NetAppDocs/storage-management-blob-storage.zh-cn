@@ -31,6 +31,7 @@ image:screenshot-edit-azure-blob-storage.png["显示如何从控制台编辑存�
 
 
 
+[[change-the-project-details]]
 == 更改项目详细信息
 
 在“项目详细信息”部分，您可以更改存储帐户的订阅和资源组。
@@ -53,6 +54,7 @@ https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/manage
 
 
 
+[[add-or-change-tags-for-objects-in-the-storage-account]]
 == 添加或更改存储帐户中对象的标签
 
 在_Tags_部分，您最多可以添加 10 个标签键/值对，或者您可以更改或删除标签键/值对。当对象添加到存储帐户时，标签就会应用于对象。如果您想添加更多标签，请选择*添加新标签*。
@@ -63,6 +65,7 @@ https://learn.microsoft.com/en-us/azure/storage/blobs/storage-manage-find-blobs[
 
 
 
+[[change-the-encryption-setting]]
 == 更改加密设置
 
 在“加密”部分中，您可以更改要使用的数据加密类型，以保护对存储帐户中数据的访问。

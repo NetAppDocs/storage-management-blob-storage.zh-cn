@@ -18,10 +18,12 @@ summary: 了解NetApp Console中 Azure Blob 存储的新功能。
 
 
 
+[[06-october-2025]]
 == 2025年10月6日
 
 
 
+[[bluexp-is-now-netapp-console]]
 === BlueXP现在是NetApp Console
 
 BlueXP已重新命名并重新设计，以更好地反映其在管理数据基础设施中的作用。
@@ -32,10 +34,12 @@ NetApp Console提供企业级跨本地和云环境的存储和数据服务的集
 
 
 
+[[05-june-2023]]
 == 2023年6月5日
 
 
 
+[[ability-to-add-new-storage-accounts-from-bluexp]]
 === 能够从BlueXP添加新的存储帐户
 
 您已经能够在BlueXP Canvas 上查看 Azure Blob 存储很长一段时间了。现在您可以直接从BlueXP添加新的存储帐户并更改现有存储帐户的属性。link:https://docs.netapp.com/us-en/storage-management-blob-storage/["了解如何添加新的 Azure Blob 存储帐户"^] 。
